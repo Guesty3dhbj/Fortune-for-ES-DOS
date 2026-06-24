@@ -1,0 +1,2 @@
+F:\programming code\C#\Packages\fortune\bin\Release\net10.0\win-x64\publish\fortune.pdb
+F:\programming code\C#\Packages\fortune\bin\Release\net10.0\win-x64\publish\fortune.exe
